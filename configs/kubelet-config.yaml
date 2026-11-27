@@ -18,6 +18,10 @@ maxPods: 16
 memorySwap:
   swapBehavior: NoSwap
 port: 10250
+# CoreDNS service IP
+clusterDNS:
+  - "10.x.x.x"
+clusterDomain: "cluster.local"
 resolvConf: "/etc/resolv.conf"
 registerNode: true
 runtimeRequestTimeout: "15m"
