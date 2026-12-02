@@ -51,3 +51,11 @@ service-account-csr.json
 .idea/
 machines.txt
 
+downloads/
+etcd-snap.db
+*.crt
+*.key
+*.csr
+node-0.kubeconfig
+node-1.kubeconfig
+dzetta.kubeconfig
